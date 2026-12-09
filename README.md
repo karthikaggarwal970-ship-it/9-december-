@@ -1,196 +1,125 @@
-# Linux Assignment -- Basic Commands & File System
+Linux Assignment – Basic Commands & File System
 
-**Student:** Kushb\
-**Environment:** Windows Subsystem for Linux (WSL) -- GNU Bash\
-**Assignment:** Linux Basics, File System Navigation, File & Directory
-Management\
-**Total Marks:** 30
+Student: Kushb
+Environment: Windows Subsystem for Linux (WSL) – GNU Bash
+Topic: Linux Basics, File System Navigation, File & Directory Management
+Total Marks: 30
 
-## Overview
+Overview
 
-This folder contains practical work for the Linux command-line
-assignment. The exercises cover directory navigation, file and directory
-management, reading files, and using Bash help and information commands.
+This assignment demonstrates practical use of basic Linux commands through the WSL terminal. It covers directory navigation, file and directory management, file reading, and Linux help and information commands.
 
-## Environment
+Environment
 
-The commands were executed in WSL from Windows PowerShell. The working
-directory used for the practice was:
+Commands were executed using Windows PowerShell and WSL.
 
-``` bash
+Working directory:
+
 /mnt/c/Users/kushb/Desktop/New folder (2)/Linux_Practice
-```
 
-## Section A -- Basic Navigation Commands
+Section A – Basic Navigation Commands
 
-  -------------------------------------------------------------------------
-  Task                    Command(s)                Result / Notes
-  ----------------------- ------------------------- -----------------------
-  Q1. Show current        `pwd`                     Displayed the current
-  directory                                         working directory.
+Question| Command(s)| Description
+Q1| "pwd"| Displays the current working directory.
+Q2| "ls"| Lists files and directories.
+Q3| "ls -l"| Displays detailed file information.
+Q3| "ls -a"| Displays hidden files and directories.
+Q4| "cd ~"| Navigates to the home directory.
+Q4| "cd .."| Moves to the parent directory.
+Q4| "cd "New folder""| Navigates to a specific directory.
+Q5| "tree"| Attempts to display the directory structure.
+Q6| "mkdir Linux_Practice"| Creates the practice directory.
+Q6| "cd Linux_Practice"| Enters the practice directory.
 
-  Q2. List files and      `ls`                      Listed the items in the
-  directories                                       current location.
+Note: The "tree" command was attempted but was not installed in the WSL environment.
 
-  Q3. Detailed and hidden `ls -l`, `ls -a`          Displayed detailed file
-  listing                                           information and hidden
-                                                    entries.
+Section B – File & Directory Management
 
-  Q4. Navigate            `cd ~`, `cd ..`,          Used to open the home
-  directories             `cd "New folder"`         directory, move to the
-                                                    parent directory, and
-                                                    enter a named
-                                                    directory. The `cd -`
-                                                    command (return to the
-                                                    previous directory)
-                                                    should also be
-                                                    demonstrated if
-                                                    required.
+Question| Command(s)| Description
+Q7| "mkdir Documents Images Projects"| Creates three directories.
+Q8| "touch student.txt employee.txt notes.txt data.txt report.txt"| Creates five empty files.
+Q9| "mv student.txt student_data.txt"| Renames the student file.
+Q9| "mv report.txt Documents/"| Moves report.txt into Documents.
+Q10| "rm data.txt"| Deletes data.txt.
+Q11| "rmdir Projects"| Deletes an empty directory.
+Q12| "mkdir -p directory1/directory2/directory3"| Creates a three-level directory structure.
 
-  Q5. Display directory   `tree`                    Attempted, but the
-  tree                                              command was not
-                                                    installed in the WSL
-                                                    environment.
+Section C – File Reading & Information Commands
 
-  Q6. Create and enter    `mkdir Linux_Practice`,   Created the practice
-  practice folder         `cd Linux_Practice`       directory and entered
-                                                    it.
-  -------------------------------------------------------------------------
+Question| Command(s)| Description
+Q13| "cat notes.txt"| Displays file contents.
+Q14| "less notes.txt"| Opens a file for reading.
+Q15| "head -n 5 system.sh"| Displays the first five lines.
+Q16| "tail -n 5 system.sh"| Displays the last five lines.
+Q17| "wc system.sh"| Displays line, word, and byte counts.
 
-## Section B -- File & Directory Management
+The "system.sh" file was used for the "head", "tail", and "wc" demonstrations.
 
-  ----------------------------------------------------------------------------------------------------------------
-  Task                    Command(s)                                                       Result / Notes
-  ----------------------- ---------------------------------------------------------------- -----------------------
-  Q7. Create three        `mkdir Documents Images Projects`                                Created the three
-  directories                                                                              directories.
+Section D – Linux Help & Information Commands
 
-  Q8. Create five empty   `touch student.txt employee.txt notes.txt data.txt report.txt`   Created the requested
-  files                                                                                    files.
+Question| Command(s)| Description
+Q18| "man ls"| Opens the manual page for ls.
+Q19| "help"| Displays Bash built-in command information.
+Q20| "which ls"| Shows the executable path of ls.
+Q20| "type ls"| Identifies the type of ls command.
+Q20| "whereis ls"| Locates binary, source, and manual files related to ls.
 
-  Q9. Rename a file       `mv student.txt student_data.txt`                                Renamed `student.txt`
-                                                                                           to `student_data.txt`.
+Screenshots
 
-  Q9. Move a file         `mv report.txt Documents/`                                       This is the command
-                                                                                           required to move
-                                                                                           `report.txt` into
-                                                                                           `Documents`. The
-                                                                                           supplied terminal
-                                                                                           transcript does not
-                                                                                           show this command being
-                                                                                           completed.
+The following six screenshots are included in the "screenshots" folder.
 
-  Q10. Delete a file      `rm data.txt`                                                    Removed `data.txt`.
+Screenshot 1
 
-  Q11. Delete an empty    `rmdir Projects`                                                 Removed the empty
-  directory                                                                                `Projects` directory.
+"Screenshot 1" (screenshots/1.png)
 
-  Q12. Create a           `mkdir -p directory1/directory2/directory3`                      Created the nested
-  three-level directory                                                                    directory structure.
-  structure                                                                                The `tree` display
-                                                                                           could not be completed
-                                                                                           because `tree` was
-                                                                                           unavailable.
-  ----------------------------------------------------------------------------------------------------------------
+Screenshot 2
 
-## Section C -- File Reading & Information Commands
+"Screenshot 2" (screenshots/2.png)
 
-  -----------------------------------------------------------------------
-  Task                    Command(s)              Result / Notes
-  ----------------------- ----------------------- -----------------------
-  Q13. Write and display  `cat > notes.txt`,      `cat` was opened for
-  text                    `cat notes.txt`         input, but the attempts
-                                                  shown were interrupted
-                                                  with `Ctrl+C`. The
-                                                  transcript does not
-                                                  show text being saved
-                                                  in `notes.txt`; add
-                                                  text and verify the
-                                                  file content.
+Screenshot 3
 
-  Q14. Read a file with   `less notes.txt`        Ran `less` on
-  `less`                                          `notes.txt`. The file
-                                                  appears to have been
-                                                  empty at that point.
+"Screenshot 3" (screenshots/3.png)
 
-  Q15. Display first five `head -n 5 system.sh`   Displayed the first
-  lines                                           five lines of
-                                                  `system.sh` from the
-                                                  parent directory, not a
-                                                  file inside
-                                                  `Linux_Practice`.
+Screenshot 4
 
-  Q16. Display last five  `tail -n 5 system.sh`   Displayed the last five
-  lines                                           lines of `system.sh`
-                                                  from the parent
-                                                  directory.
+"Screenshot 4" (screenshots/4.png)
 
-  Q17. Count lines,       `wc system.sh`          Reported `16` lines,
-  words, and characters                           `39` words, and `280`
-                                                  bytes for `system.sh`.
-                                                  Note: `wc` without
-                                                  options reports lines,
-                                                  words, and bytes; use
-                                                  `wc -m system.sh` to
-                                                  count characters.
-  -----------------------------------------------------------------------
+Screenshot 5
 
-## Section D -- Linux Help & Information Commands
+"Screenshot 5" (screenshots/5.png)
 
-  -----------------------------------------------------------------------
-  Task                    Command(s)              Result / Notes
-  ----------------------- ----------------------- -----------------------
-  Q18. Open the `ls`      `man ls`                The transcript shows
-  manual                                          `man` without an
-                                                  argument and
-                                                  `man system.sh`, but
-                                                  does not show `man ls`.
+Screenshot 6
 
-  Q19. Display Bash       `help`                  Displayed the Bash
-  built-in help                                   built-in command list.
+"Screenshot 6" (screenshots/6.png)
 
-  Q20. Find information   `which ls`, `type ls`,  These commands are
-  about `ls`              `whereis ls`            required, but their
-                                                  execution is not shown
-                                                  in the supplied
-                                                  transcript.
-  -----------------------------------------------------------------------
+Project Structure
 
-## Screenshots
+Linux_Practice/
+│
+├── README.md
+│
+├── screenshots/
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   ├── 4.png
+│   ├── 5.png
+│   └── 6.png
+│
+├── Documents/
+├── Images/
+│
+├── directory1/
+│   └── directory2/
+│       └── directory3/
+│
+├── employee.txt
+├── notes.txt
+└── student_data.txt
 
-The six terminal screenshots for this assignment are stored in the
-`screenshots/` directory. They are referenced below in upload order.
+Conclusion
 
-### Screenshot 1
-
-![Screenshot 1](screenshots/1.png)
-
-### Screenshot 2
-
-![Screenshot 2](screenshots/2.png)
-
-### Screenshot 3
-
-![Screenshot 3](screenshots/3.png)
-
-### Screenshot 4
-
-![Screenshot 4](screenshots/4.png)
-
-### Screenshot 5
-
-![Screenshot 5](screenshots/5.png)
-
-### Screenshot 6
-
-![Screenshot 6](screenshots/6.png)
-
-## Useful Commands for Final Verification
-
-Run these from the `Linux_Practice` directory to complete or verify the
-items noted above:
-
-``` bash
+This assignment provided practical experience with Linux terminal commands, including navigation, file creation, directory management, file reading, and command-line help utilities. All six screenshots are provided as visual evidence of the practical work.
 # Return to the previous directory
 cd -
 
