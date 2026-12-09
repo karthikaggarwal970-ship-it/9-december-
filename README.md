@@ -1,6 +1,6 @@
 # Linux Assignment -- Basic Commands & File System
 
-**Student:** Kushb\
+**Student:** Karthik\
 **Environment:** Windows Subsystem for Linux (WSL) -- GNU Bash\
 **Assignment:** Linux Basics, File System Navigation, File & Directory
 Management\
@@ -236,13 +236,13 @@ attempted command as evidence.
 -   [x] `student.txt` was renamed to `student_data.txt`.
 -   [x] `data.txt` was deleted.
 -   [x] A three-level nested directory was created.
+-   [x] Re-run `head`, `tail`, and `wc` on the intended file inside
+    `Linux_Practice`, if the assignment requires all file-reading tasks
+    to be performed there.
 -   [ ] Move `report.txt` into `Documents` and capture the result.
 -   [ ] Add text to `notes.txt` and verify it with `cat` and `less`.
 -   [ ] Capture successful `tree` output, if available.
 -   [ ] Run `man ls`, `which ls`, `type ls`, and `whereis ls`.
--   [ ] Re-run `head`, `tail`, and `wc` on the intended file inside
-    `Linux_Practice`, if the assignment requires all file-reading tasks
-    to be performed there.
 
 ## Conclusion
 
